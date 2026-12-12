@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.oxcode-memory/
+.env
+.env.*
+!.env.example
+*.local
